@@ -13,10 +13,36 @@ body {
     color:crimson;
     font-size: 70px;
 }
+
 #sott{
     font-size: 40px;
 }
 
+#contator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  margin-top: 1rem;
+}
+
+span {
+  font-size: 3rem;
+  background-color: #921919;
+  padding: 2px 12px;
+  margin-left: 16px;
+  margin-right: 16px;
+  border-radius: 4px;
+  color: #fff;
+}
+
+button {
+  font-size: 3rem;
+  cursor: pointer;
+  background-color: transparent;
+  border: 0px;
+  color: #fff;
+}
 
 
 
